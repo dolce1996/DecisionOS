@@ -1,6 +1,6 @@
 {
   "systemStatus": "AI CEO running Korea public-data market engine",
-  "lastRun": "2026-12-11T01:13:00.200Z",
+  "lastRun": "2026-12-11T16:26:14.415Z",
   "topCandidate": "한국 입찰·제안서 AI 작성 도구",
   "company": {
     "mission": "한국 공공·정부·조달·창업지원 공개 신호를 최대한 수집하고, 수익성 높은 사업을 고르고, 다음 실험을 설계하는 AI CEO 대시보드입니다.",
@@ -10,7 +10,7 @@
     "currentGoal": "무료 공개/공공 데이터만으로 한국 시장 1순위 사업 결정"
   },
   "kpis": {
-    "liveSignals": 299,
+    "liveSignals": 308,
     "publicSignals": 127,
     "sources": 10,
     "opportunitiesScored": 6,
@@ -21,11 +21,11 @@
   "decision": {
     "score": 100,
     "action": "BUILD_EXPERIMENT",
-    "summary": "한국 입찰·제안서 AI 작성 도구가 현재 한국 시장 1순위입니다. 전체 공개 신호 299개, 공공/정부/조달 신호 127개, 수익성/제작용이성/공공데이터 적합도/위험도를 반영했습니다.",
+    "summary": "한국 입찰·제안서 AI 작성 도구가 현재 한국 시장 1순위입니다. 전체 공개 신호 308개, 공공/정부/조달 신호 127개, 수익성/제작용이성/공공데이터 적합도/위험도를 반영했습니다.",
     "reason": "무료 공개/공공 신호 기준으로 한국 입찰·제안서 AI 작성 도구가 가장 강합니다. 공공 신호 127개가 수집되었고, 공공데이터 적합도와 수익성이 모두 높아 첫 MVP 실험 대상으로 선정합니다."
   },
   "experiment": {
-    "id": "EXP-20261211011300",
+    "id": "EXP-20261211162614",
     "title": "한국 입찰·제안서 AI 작성 도구 48시간 한국 시장 검증",
     "market": "한국",
     "hypothesis": "입찰 참여 중소기업, SI 업체, 용역 회사는 입찰 공고 요약 + 제안서 초안 + 제출 체크리스트에 비용을 지불할 가능성이 있다.",
@@ -90,31 +90,10 @@
     {
       "name": "한국 정부지원금·보조금 Finder",
       "score": 100,
-      "summary": "복잡한 한국 정부지원금 정보를 업종별로 자동 매칭합니다. 신호 48개, 공공신호 37개, 수익성 86, 제작용이성 76, 공공데이터적합도 94, 위험도 54.",
+      "summary": "복잡한 한국 정부지원금 정보를 업종별로 자동 매칭합니다. 신호 47개, 공공신호 37개, 수익성 86, 제작용이성 76, 공공데이터적합도 94, 위험도 54.",
       "target": "소상공인, 스타트업, 중소기업",
       "product": "지원사업 자동 매칭 + 신청 체크리스트 + 알림",
       "evidence": [
-        {
-          "source": "K-Startup",
-          "title": "창업진흥원, K-Startup 바로가기 - k-startup.go.kr",
-          "query": "site:k-startup.go.kr 창업지원사업 AI 자동화",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1TeXJQR1RCMS1rR0U0VHdMY3pFV3NlVWhKN2hobk55NGtWMnl5RFQ2VGpPQ2hWQTVxanhrOHI2dXN4UQ?oc=5",
-          "createdAt": "Wed, 23 Dec 2015 16:28:36 GMT"
-        },
-        {
-          "source": "K-Startup",
-          "title": "- k-startup.go.kr",
-          "query": "site:k-startup.go.kr 창업지원사업 AI 자동화",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FSS1tR3BYdlk0OXp1WFRwX3o5elVOTTExTXBSZ0hNM2poNlJXdlVfS0hCVmthWG5rSTFMcGc4N3Z5alBBcGlXRW5Md3dobTU5OUNBdGZDTXQxeVJHWkxfeVBsVDlUVXUxMkkxSFR3?oc=5",
-          "createdAt": "Sun, 07 Aug 2022 23:04:03 GMT"
-        },
-        {
-          "source": "K-Startup",
-          "title": "홈페이지 새창열림 - K-Startup - k-startup.go.kr",
-          "query": "site:k-startup.go.kr 창업지원사업 AI 자동화",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xR3E0c1BMUVBWdlJCd0JuLVllN19POXVNRDhiTlBuTEV3OTA1LXAycXJBTDN5MHBRZ21CTDVYVmJKMVVlYzdpQ2Vpd2w0T2ZiTXZwUVpCdHV0N2tYOWVvVlNJTDZNMzUwYnc?oc=5",
-          "createdAt": "Fri, 27 Sep 2024 19:55:47 GMT"
-        },
         {
           "source": "K-Startup",
           "title": "K-Startup 창업지원포털 - k-startup.go.kr",
@@ -128,6 +107,27 @@
           "query": "site:k-startup.go.kr 소상공인 창업 지원사업",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5YeS1iMXJLWEdZWWZ1RjF4bUVKMGZJWlQyR2dGRWpWTTE2bndMbmN0ZDJBTDJZdjZWSEdLLXZXTURMOHRaQ19pVHFIOA?oc=5",
           "createdAt": "Thu, 26 Mar 2026 02:23:12 GMT"
+        },
+        {
+          "source": "K-Startup",
+          "title": "창업진흥원, K-Startup 바로가기 - k-startup.go.kr",
+          "query": "site:k-startup.go.kr 소상공인 창업 지원사업",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1TeXJQR1RCMS1rR0U0VHdMY3pFV3NlVWhKN2hobk55NGtWMnl5RFQ2VGpPQ2hWQTVxanhrOHI2dXN4UQ?oc=5",
+          "createdAt": "Wed, 23 Dec 2015 16:28:36 GMT"
+        },
+        {
+          "source": "K-Startup",
+          "title": "- k-startup.go.kr",
+          "query": "site:k-startup.go.kr 소상공인 창업 지원사업",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FSS1tR3BYdlk0OXp1WFRwX3o5elVOTTExTXBSZ0hNM2poNlJXdlVfS0hCVmthWG5rSTFMcGc4N3Z5alBBcGlXRW5Md3dobTU5OUNBdGZDTXQxeVJHWkxfeVBsVDlUVXUxMkkxSFR3?oc=5",
+          "createdAt": "Sun, 07 Aug 2022 23:04:03 GMT"
+        },
+        {
+          "source": "K-Startup",
+          "title": "홈페이지 새창열림 - K-Startup - k-startup.go.kr",
+          "query": "site:k-startup.go.kr 소상공인 창업 지원사업",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xR3E0c1BMUVBWdlJCd0JuLVllN19POXVNRDhiTlBuTEV3OTA1LXAycXJBTDN5MHBRZ21CTDVYVmJKMVVlYzdpQ2Vpd2w0T2ZiTXZwUVpCdHV0N2tYOWVvVlNJTDZNMzUwYnc?oc=5",
+          "createdAt": "Fri, 27 Sep 2024 19:55:47 GMT"
         },
         {
           "source": "중소벤처기업부",
@@ -141,31 +141,10 @@
     {
       "name": "한국 소상공인 업무 자동화 Finder",
       "score": 100,
-      "summary": "반복 수작업이 많은 한국 소상공인의 업무를 자동화 상품으로 전환합니다. 신호 139개, 공공신호 62개, 수익성 84, 제작용이성 78, 공공데이터적합도 76, 위험도 45.",
+      "summary": "반복 수작업이 많은 한국 소상공인의 업무를 자동화 상품으로 전환합니다. 신호 149개, 공공신호 62개, 수익성 84, 제작용이성 78, 공공데이터적합도 76, 위험도 45.",
       "target": "한국 소상공인, 학원, 병원, 매장, 1인 사업자",
       "product": "업종별 반복 업무 자동화 템플릿 + 소형 SaaS",
       "evidence": [
-        {
-          "source": "K-Startup",
-          "title": "창업진흥원, K-Startup 바로가기 - k-startup.go.kr",
-          "query": "site:k-startup.go.kr 창업지원사업 AI 자동화",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1TeXJQR1RCMS1rR0U0VHdMY3pFV3NlVWhKN2hobk55NGtWMnl5RFQ2VGpPQ2hWQTVxanhrOHI2dXN4UQ?oc=5",
-          "createdAt": "Wed, 23 Dec 2015 16:28:36 GMT"
-        },
-        {
-          "source": "K-Startup",
-          "title": "- k-startup.go.kr",
-          "query": "site:k-startup.go.kr 창업지원사업 AI 자동화",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FSS1tR3BYdlk0OXp1WFRwX3o5elVOTTExTXBSZ0hNM2poNlJXdlVfS0hCVmthWG5rSTFMcGc4N3Z5alBBcGlXRW5Md3dobTU5OUNBdGZDTXQxeVJHWkxfeVBsVDlUVXUxMkkxSFR3?oc=5",
-          "createdAt": "Sun, 07 Aug 2022 23:04:03 GMT"
-        },
-        {
-          "source": "K-Startup",
-          "title": "홈페이지 새창열림 - K-Startup - k-startup.go.kr",
-          "query": "site:k-startup.go.kr 창업지원사업 AI 자동화",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xR3E0c1BMUVBWdlJCd0JuLVllN19POXVNRDhiTlBuTEV3OTA1LXAycXJBTDN5MHBRZ21CTDVYVmJKMVVlYzdpQ2Vpd2w0T2ZiTXZwUVpCdHV0N2tYOWVvVlNJTDZNMzUwYnc?oc=5",
-          "createdAt": "Fri, 27 Sep 2024 19:55:47 GMT"
-        },
         {
           "source": "K-Startup",
           "title": "K-Startup 창업지원포털 - k-startup.go.kr",
@@ -181,6 +160,27 @@
           "createdAt": "Thu, 26 Mar 2026 02:23:12 GMT"
         },
         {
+          "source": "K-Startup",
+          "title": "창업진흥원, K-Startup 바로가기 - k-startup.go.kr",
+          "query": "site:k-startup.go.kr 소상공인 창업 지원사업",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1TeXJQR1RCMS1rR0U0VHdMY3pFV3NlVWhKN2hobk55NGtWMnl5RFQ2VGpPQ2hWQTVxanhrOHI2dXN4UQ?oc=5",
+          "createdAt": "Wed, 23 Dec 2015 16:28:36 GMT"
+        },
+        {
+          "source": "K-Startup",
+          "title": "- k-startup.go.kr",
+          "query": "site:k-startup.go.kr 소상공인 창업 지원사업",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FSS1tR3BYdlk0OXp1WFRwX3o5elVOTTExTXBSZ0hNM2poNlJXdlVfS0hCVmthWG5rSTFMcGc4N3Z5alBBcGlXRW5Md3dobTU5OUNBdGZDTXQxeVJHWkxfeVBsVDlUVXUxMkkxSFR3?oc=5",
+          "createdAt": "Sun, 07 Aug 2022 23:04:03 GMT"
+        },
+        {
+          "source": "K-Startup",
+          "title": "홈페이지 새창열림 - K-Startup - k-startup.go.kr",
+          "query": "site:k-startup.go.kr 소상공인 창업 지원사업",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xR3E0c1BMUVBWdlJCd0JuLVllN19POXVNRDhiTlBuTEV3OTA1LXAycXJBTDN5MHBRZ21CTDVYVmJKMVVlYzdpQ2Vpd2w0T2ZiTXZwUVpCdHV0N2tYOWVvVlNJTDZNMzUwYnc?oc=5",
+          "createdAt": "Fri, 27 Sep 2024 19:55:47 GMT"
+        },
+        {
           "source": "중소벤처기업부",
           "title": "중소벤처기업부 장관 - 중소벤처기업부",
           "query": "site:mss.go.kr 소상공인 지원사업 디지털",
@@ -192,7 +192,7 @@
     {
       "name": "한국 규제·세금 변경 알림 서비스",
       "score": 100,
-      "summary": "자영업자가 놓치기 쉬운 세금·노무·규정 변화를 알림 서비스로 만듭니다. 신호 42개, 공공신호 22개, 수익성 87, 제작용이성 62, 공공데이터적합도 88, 위험도 62.",
+      "summary": "자영업자가 놓치기 쉬운 세금·노무·규정 변화를 알림 서비스로 만듭니다. 신호 52개, 공공신호 22개, 수익성 87, 제작용이성 62, 공공데이터적합도 88, 위험도 62.",
       "target": "자영업자, 프리랜서, 작은 법인",
       "product": "세금/노무/규정 변경 알림 + 체크리스트",
       "evidence": [
@@ -328,32 +328,32 @@
         },
         {
           "source": "GitHub Search",
-          "title": "Divakar768/amendtrail: AmendTrail — Local-first scope-change register and proposal generator for freelancers and small agencies.",
-          "query": "proposal generator created:>2026-06-01",
-          "url": "https://github.com/Divakar768/amendtrail",
-          "createdAt": "2026-12-10T16:55:24Z"
-        },
-        {
-          "source": "GitHub Search",
           "title": "lm203688/propkit-lx: PropKit — local-first AI proposal &amp; quote generator PWA (PropForge).",
           "query": "proposal generator created:>2026-06-01",
           "url": "https://github.com/lm203688/propkit-lx",
           "createdAt": "2026-12-09T08:09:21Z"
+        },
+        {
+          "source": "GitHub Search",
+          "title": "Divakar768/amendtrail: AmendTrail — Local-first scope-change register and proposal generator for freelancers and small agencies.",
+          "query": "proposal generator created:>2026-06-01",
+          "url": "https://github.com/Divakar768/amendtrail",
+          "createdAt": "2026-12-10T16:55:24Z"
         }
       ]
     }
   ],
   "logs": [
-    "[2026-12-11T01:13:00.200Z] Korea public-data CEO engine started.",
-    "[2026-12-11T01:13:00.318Z] Reddit failed: r/korea — HTTP 403",
-    "[2026-12-11T01:13:00.338Z] Reddit failed: r/Entrepreneur — HTTP 403",
-    "[2026-12-11T01:13:00.363Z] Reddit failed: r/smallbusiness — HTTP 403",
-    "[2026-12-11T01:13:00.386Z] Reddit failed: r/SaaS — HTTP 403",
-    "[2026-12-11T01:13:02.591Z] Market news failed: 한국 규제 변화 자영업 — HTTP 429",
-    "[2026-12-11T01:13:00.200Z] 299 total Korean-market signals collected.",
-    "[2026-12-11T01:13:00.200Z] 127 public-sector/government/procurement signals collected.",
-    "[2026-12-11T01:13:00.200Z] 10 public sources used.",
-    "[2026-12-11T01:13:00.200Z] CEO selected: 한국 입찰·제안서 AI 작성 도구 (100/100).",
-    "[2026-12-11T01:13:00.200Z] Next experiment designed: 한국 입찰·제안서 AI 작성 도구 48시간 한국 시장 검증."
+    "[2026-12-11T16:26:14.415Z] Korea public-data CEO engine started.",
+    "[2026-12-11T16:26:14.535Z] Reddit failed: r/korea — HTTP 403",
+    "[2026-12-11T16:26:14.554Z] Reddit failed: r/Entrepreneur — HTTP 403",
+    "[2026-12-11T16:26:14.569Z] Reddit failed: r/smallbusiness — HTTP 403",
+    "[2026-12-11T16:26:14.581Z] Reddit failed: r/SaaS — HTTP 403",
+    "[2026-12-11T16:26:14.768Z] Public sector search failed: K-Startup — HTTP 429",
+    "[2026-12-11T16:26:14.415Z] 308 total Korean-market signals collected.",
+    "[2026-12-11T16:26:14.415Z] 127 public-sector/government/procurement signals collected.",
+    "[2026-12-11T16:26:14.415Z] 10 public sources used.",
+    "[2026-12-11T16:26:14.415Z] CEO selected: 한국 입찰·제안서 AI 작성 도구 (100/100).",
+    "[2026-12-11T16:26:14.415Z] Next experiment designed: 한국 입찰·제안서 AI 작성 도구 48시간 한국 시장 검증."
   ]
 }
