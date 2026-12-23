@@ -1,6 +1,6 @@
 {
   "systemStatus": "AI CEO running Korea public-data market engine",
-  "lastRun": "2026-12-23T09:12:53.066Z",
+  "lastRun": "2026-12-23T16:39:32.189Z",
   "topCandidate": "한국 입찰·제안서 AI 작성 도구",
   "company": {
     "mission": "한국 공공·정부·조달·창업지원 공개 신호를 최대한 수집하고, 수익성 높은 사업을 고르고, 다음 실험을 설계하는 AI CEO 대시보드입니다.",
@@ -10,8 +10,8 @@
     "currentGoal": "무료 공개/공공 데이터만으로 한국 시장 1순위 사업 결정"
   },
   "kpis": {
-    "liveSignals": 299,
-    "publicSignals": 117,
+    "liveSignals": 312,
+    "publicSignals": 130,
     "sources": 10,
     "opportunitiesScored": 6,
     "topScore": 100,
@@ -21,11 +21,11 @@
   "decision": {
     "score": 100,
     "action": "BUILD_EXPERIMENT",
-    "summary": "한국 입찰·제안서 AI 작성 도구가 현재 한국 시장 1순위입니다. 전체 공개 신호 299개, 공공/정부/조달 신호 117개, 수익성/제작용이성/공공데이터 적합도/위험도를 반영했습니다.",
-    "reason": "무료 공개/공공 신호 기준으로 한국 입찰·제안서 AI 작성 도구가 가장 강합니다. 공공 신호 117개가 수집되었고, 공공데이터 적합도와 수익성이 모두 높아 첫 MVP 실험 대상으로 선정합니다."
+    "summary": "한국 입찰·제안서 AI 작성 도구가 현재 한국 시장 1순위입니다. 전체 공개 신호 312개, 공공/정부/조달 신호 130개, 수익성/제작용이성/공공데이터 적합도/위험도를 반영했습니다.",
+    "reason": "무료 공개/공공 신호 기준으로 한국 입찰·제안서 AI 작성 도구가 가장 강합니다. 공공 신호 130개가 수집되었고, 공공데이터 적합도와 수익성이 모두 높아 첫 MVP 실험 대상으로 선정합니다."
   },
   "experiment": {
-    "id": "EXP-20261223091253",
+    "id": "EXP-20261223163932",
     "title": "한국 입찰·제안서 AI 작성 도구 48시간 한국 시장 검증",
     "market": "한국",
     "hypothesis": "입찰 참여 중소기업, SI 업체, 용역 회사는 입찰 공고 요약 + 제안서 초안 + 제출 체크리스트에 비용을 지불할 가능성이 있다.",
@@ -39,7 +39,7 @@
     {
       "name": "한국 입찰·제안서 AI 작성 도구",
       "score": 100,
-      "summary": "한국 중소기업의 입찰·제안서 작성 부담을 줄이는 문서 자동화 서비스입니다. 신호 66개, 공공신호 35개, 수익성 92, 제작용이성 70, 공공데이터적합도 90, 위험도 58.",
+      "summary": "한국 중소기업의 입찰·제안서 작성 부담을 줄이는 문서 자동화 서비스입니다. 신호 77개, 공공신호 46개, 수익성 92, 제작용이성 70, 공공데이터적합도 90, 위험도 58.",
       "target": "입찰 참여 중소기업, SI 업체, 용역 회사",
       "product": "입찰 공고 요약 + 제안서 초안 + 제출 체크리스트",
       "evidence": [
@@ -52,10 +52,24 @@
         },
         {
           "source": "나라장터/조달",
+          "title": "생성형 AI 실감콘텐츠 전시 공간 조성 용역 입찰공고 - 나라장터",
+          "query": "site:g2b.go.kr AI 용역 입찰 제안서",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRXZhNTVUa0dDUWVxMlY2QlFMdktBdm1xQ0U3UW1DcEtBdVZoQTdOcm1lblBpMnpwbzBSN3VJQjVmdmpxTE9iT1RIaU5tYjhPdG5YNGFtdHVTX1ZYTVh5bDVObEhxajNaR1lDU2lJQk0xSERNS2N3MjBlZ2VCRjY0dkpMYktsc0ZUWG0tWHNFOTY4WWNTamhKY3N6NDdhU1ppNDhfRzFjMmd3SWZkUkt2ZEFkZU42S25wU0lNLURmWnNvY2lpOFN4ekpxMmZKd1pPVlRJ?oc=5",
+          "createdAt": "Fri, 18 Sep 2026 07:00:00 GMT"
+        },
+        {
+          "source": "나라장터/조달",
           "title": "『올인원 AI 투자 레벨업 프로그램 운영 용역』 제안서 제출안내 공고(협상에 의한 계약) - 나라장터",
           "query": "site:g2b.go.kr AI 용역 입찰 제안서",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNS1U1d29vWGI0YVhyYUNta193MGpBU09PaFhQUXgzNUl4RkJCeXhsbElIUUlkUjd5dTBFVG5ZSXVMVGJTbWF2VWJjTTk4b2hYR0Q0MWpybzJZbVR5bWRiSjVKMzJNVU9DVDdPNkVMQmgwNXJQQjZydTVaNDBzN3Rad3dhRFdyU25CM0E5T2JpU3QzR3RFVXFsZV9VS1AzNWxCUWgtLUUxTU5vUW55RUpTRlVRaWxVVEVZZ1VmaWNQalFBTFJ2RzdNMTJvcjVQTnI5SWx3Vjhn?oc=5",
           "createdAt": "Wed, 16 Dec 2026 01:00:00 GMT"
+        },
+        {
+          "source": "나라장터/조달",
+          "title": "(재)한국AI의료헬스케어연구원 - 나라장터",
+          "query": "site:g2b.go.kr AI 용역 입찰 제안서",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd01TM1l5X3NtZVg0Z0ZOUHh2MlpDaW9GY1Z3eUdnVFlWeWh0Z0o5Uy0tOXpKT3lvVDhwdEpNOUxRdE5TUEFzbUE2VE8wTVJDbHpVSkEwTi1MajRtMmFTdHlkTndXRVBnQ2ZXb2ZpXzhWSG1zS1YwdUxOMkV3cEFqWkxwWlhxQWlNVVVvbU92Z2NZbGZoNDRZcm5OSlhKU3ZrM21BbHNzSGVCMDhkUHdYNjF1dw?oc=5",
+          "createdAt": "Fri, 18 Dec 2026 01:32:37 GMT"
         },
         {
           "source": "나라장터/조달",
@@ -66,31 +80,17 @@
         },
         {
           "source": "나라장터/조달",
-          "title": "생성형 AI 실감콘텐츠 전시 공간 조성 용역 입찰공고 - 나라장터",
+          "title": "2026학년도글로벌 AI 리서치 프로그램 위탁 운영 용역 입찰 - 나라장터",
           "query": "site:g2b.go.kr AI 용역 입찰 제안서",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRXZhNTVUa0dDUWVxMlY2QlFMdktBdm1xQ0U3UW1DcEtBdVZoQTdOcm1lblBpMnpwbzBSN3VJQjVmdmpxTE9iT1RIaU5tYjhPdG5YNGFtdHVTX1ZYTVh5bDVObEhxajNaR1lDU2lJQk0xSERNS2N3MjBlZ2VCRjY0dkpMYktsc0ZUWG0tWHNFOTY4WWNTamhKY3N6NDdhU1ppNDhfRzFjMmd3SWZkUkt2ZEFkZU42S25wU0lNLURmWnNvY2lpOFN4ekpxMmZKd1pPVlRJ?oc=5",
-          "createdAt": "Fri, 18 Sep 2026 07:00:00 GMT"
-        },
-        {
-          "source": "나라장터/조달",
-          "title": "AI 시제품개발·제작지원플랫폼구축용역전자입찰공고 - 나라장터",
-          "query": "site:g2b.go.kr AI 용역 입찰 제안서",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcTFvUEIzTHcyTVpUa21YVnNxTXJCcGRGLWRCaGRCZjhhSnVNVlpSeDNDeENSYWwxOFFwcl9xZFc2YjAyXzNpYVdLaE5FalRiRW1VRHZOOWk2dDJNenBCejYwZjZvZ2JRUUpFLVlEQzlaSjVKV3FnMG11QXB2ZUNzN2RkUXNUbUMzYTM5YU5UaVdpUURaT0ZCQkpoZmxrSlJIcDRfOWpGTzd6aGdtTEg2ZTJ3YjNLRW5hRndMaHJuaFJFNGp1WWxrNkZJTW5ucGd2aUp1bWVn?oc=5",
-          "createdAt": "Fri, 06 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "source": "나라장터/조달",
-          "title": "「W브릿지 AI 경력개발 솔루션 서비스 개발․구축」 사업 용역 입찰 공고 - 나라장터",
-          "query": "site:g2b.go.kr AI 용역 입찰 제안서",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVG5zb0pPQ3duaXlCeXRSQ043SW5NTGRtcHA2WHVYMFpFMm91WVVDUW1CSTFGY3RxcGlIeWRiSTZxeUI1ajRBOUI4TjZYOGw5cTRNbnR1d2VQWjB1YWxIdGZKQjlTYlhwMi1YSjM2VjN1LUlBZlRXQjUycTlVYm9fcGkxZGk0ajNuVC04a0hQRDBOa3dPOUtacXJqUWsyR29rNzktdFRfU0xxVW5EMnh5ZGV2ajEzWHctNTZZY2lFRm5RSEJIT1pYNGZfSG9CQmQ2c19qNVZB?oc=5",
-          "createdAt": "Wed, 25 Feb 2026 08:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQREFvZGhZX0dVTVVkNG0tTWkwY0hYemlsdWk3TlYyVVMya2ZiX055UlVzbjdGQURjLVBYRVcwRWhLQ1JDclU3clFHN1RjcnFVQjA4eXhxRU1jcjNVZ0NGdVNBVDFDcDBlWjZxYXlSMHZYcXFYdmhvdGNvZjlXd0hwcmRqcUJNR2Z0M1RhcjZ2QmFxUzhEZjN3RnhmdHBHa3I4bmlkMGFLYUMzUnRST245Vzk4MWZJNUNvWXRBcEVVakZVZEJ6MXlzcEdiczVRNlg4S3pNdzNB?oc=5",
+          "createdAt": "Mon, 07 Dec 2026 17:59:48 GMT"
         }
       ]
     },
     {
       "name": "한국 정부지원금·보조금 Finder",
       "score": 100,
-      "summary": "복잡한 한국 정부지원금 정보를 업종별로 자동 매칭합니다. 신호 48개, 공공신호 37개, 수익성 86, 제작용이성 76, 공공데이터적합도 94, 위험도 54.",
+      "summary": "복잡한 한국 정부지원금 정보를 업종별로 자동 매칭합니다. 신호 51개, 공공신호 39개, 수익성 86, 제작용이성 76, 공공데이터적합도 94, 위험도 54.",
       "target": "소상공인, 스타트업, 중소기업",
       "product": "지원사업 자동 매칭 + 신청 체크리스트 + 알림",
       "evidence": [
@@ -124,24 +124,24 @@
         },
         {
           "source": "K-Startup",
+          "title": "신규 사업 공고 - K-Startup - k-startup.go.kr",
+          "query": "site:k-startup.go.kr 소상공인 창업 지원사업",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12MHROX094YW1DQWJCbVkzQi1SbkRvdW5fTGc3NkFpdXp4MTBPVTVmdWdzeFFSNlFhVlF5b2NRNkk3WGJNWDRVWTVUd1Z4aDA2dEhQamlvd0dyZkF4dlBrWGVR?oc=5",
+          "createdAt": "Fri, 28 Jan 2022 01:36:04 GMT"
+        },
+        {
+          "source": "K-Startup",
           "title": "창업에듀란? - k-startup.go.kr",
           "query": "site:k-startup.go.kr 소상공인 창업 지원사업",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE53MVd0SWN3NGc1UEc2SnRzbUUzVlNYaUVGWEF4UWlENWVDWkN6emh2ZFpsVzlhbk5JSFZUZ3dDaC16SjlIaVQw?oc=5",
           "createdAt": "Wed, 29 Jan 2020 16:56:39 GMT"
-        },
-        {
-          "source": "K-Startup",
-          "title": "문서뷰어 - k-startup.go.kr",
-          "query": "site:k-startup.go.kr 중소기업 디지털 전환 지원",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNVRxUUR0QU9OMmpBUVZtZWNxUnpiUXZXTmFiTGtnYWtod25HV05zbTYtZ3VENWxNMFhrWWYwS19VOWdMV1R4UE1mYm16NmVOd195bDdTT01yVVNOZ05DSE1UeWlPR1RnR3BWcnZuNENKN19zZEIwYnl0V3RIOUtDMU5QQ3ZJaDVkdEFSV0JEb0dCRy16R3pUMlV6bDlnR0R5QnRFRkNJUWE1ellyQ2c?oc=5",
-          "createdAt": "Tue, 22 Dec 2026 10:51:45 GMT"
         }
       ]
     },
     {
       "name": "한국 소상공인 업무 자동화 Finder",
       "score": 100,
-      "summary": "반복 수작업이 많은 한국 소상공인의 업무를 자동화 상품으로 전환합니다. 신호 150개, 공공신호 62개, 수익성 84, 제작용이성 78, 공공데이터적합도 76, 위험도 45.",
+      "summary": "반복 수작업이 많은 한국 소상공인의 업무를 자동화 상품으로 전환합니다. 신호 152개, 공공신호 63개, 수익성 84, 제작용이성 78, 공공데이터적합도 76, 위험도 45.",
       "target": "한국 소상공인, 학원, 병원, 매장, 1인 사업자",
       "product": "업종별 반복 업무 자동화 템플릿 + 소형 SaaS",
       "evidence": [
@@ -175,17 +175,17 @@
         },
         {
           "source": "K-Startup",
+          "title": "신규 사업 공고 - K-Startup - k-startup.go.kr",
+          "query": "site:k-startup.go.kr 소상공인 창업 지원사업",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12MHROX094YW1DQWJCbVkzQi1SbkRvdW5fTGc3NkFpdXp4MTBPVTVmdWdzeFFSNlFhVlF5b2NRNkk3WGJNWDRVWTVUd1Z4aDA2dEhQamlvd0dyZkF4dlBrWGVR?oc=5",
+          "createdAt": "Fri, 28 Jan 2022 01:36:04 GMT"
+        },
+        {
+          "source": "K-Startup",
           "title": "창업에듀란? - k-startup.go.kr",
           "query": "site:k-startup.go.kr 소상공인 창업 지원사업",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE53MVd0SWN3NGc1UEc2SnRzbUUzVlNYaUVGWEF4UWlENWVDWkN6emh2ZFpsVzlhbk5JSFZUZ3dDaC16SjlIaVQw?oc=5",
           "createdAt": "Wed, 29 Jan 2020 16:56:39 GMT"
-        },
-        {
-          "source": "K-Startup",
-          "title": "문서뷰어 - k-startup.go.kr",
-          "query": "site:k-startup.go.kr 중소기업 디지털 전환 지원",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNVRxUUR0QU9OMmpBUVZtZWNxUnpiUXZXTmFiTGtnYWtod25HV05zbTYtZ3VENWxNMFhrWWYwS19VOWdMV1R4UE1mYm16NmVOd195bDdTT01yVVNOZ05DSE1UeWlPR1RnR3BWcnZuNENKN19zZEIwYnl0V3RIOUtDMU5QQ3ZJaDVkdEFSV0JEb0dCRy16R3pUMlV6bDlnR0R5QnRFRkNJUWE1ellyQ2c?oc=5",
-          "createdAt": "Tue, 22 Dec 2026 10:51:45 GMT"
         }
       ]
     },
@@ -344,16 +344,15 @@
     }
   ],
   "logs": [
-    "[2026-12-23T09:12:53.066Z] Korea public-data CEO engine started.",
-    "[2026-12-23T09:12:53.240Z] Reddit failed: r/korea — HTTP 403",
-    "[2026-12-23T09:12:53.296Z] Reddit failed: r/Entrepreneur — HTTP 403",
-    "[2026-12-23T09:12:53.338Z] Reddit failed: r/smallbusiness — HTTP 403",
-    "[2026-12-23T09:12:53.385Z] Reddit failed: r/SaaS — HTTP 403",
-    "[2026-12-23T09:12:54.495Z] Public sector search failed: 나라장터/조달 — HTTP 429",
-    "[2026-12-23T09:12:53.066Z] 299 total Korean-market signals collected.",
-    "[2026-12-23T09:12:53.066Z] 117 public-sector/government/procurement signals collected.",
-    "[2026-12-23T09:12:53.066Z] 10 public sources used.",
-    "[2026-12-23T09:12:53.066Z] CEO selected: 한국 입찰·제안서 AI 작성 도구 (100/100).",
-    "[2026-12-23T09:12:53.066Z] Next experiment designed: 한국 입찰·제안서 AI 작성 도구 48시간 한국 시장 검증."
+    "[2026-12-23T16:39:32.189Z] Korea public-data CEO engine started.",
+    "[2026-12-23T16:39:32.381Z] Reddit failed: r/korea — HTTP 403",
+    "[2026-12-23T16:39:32.453Z] Reddit failed: r/Entrepreneur — HTTP 403",
+    "[2026-12-23T16:39:32.510Z] Reddit failed: r/smallbusiness — HTTP 403",
+    "[2026-12-23T16:39:32.593Z] Reddit failed: r/SaaS — HTTP 403",
+    "[2026-12-23T16:39:32.189Z] 312 total Korean-market signals collected.",
+    "[2026-12-23T16:39:32.189Z] 130 public-sector/government/procurement signals collected.",
+    "[2026-12-23T16:39:32.189Z] 10 public sources used.",
+    "[2026-12-23T16:39:32.189Z] CEO selected: 한국 입찰·제안서 AI 작성 도구 (100/100).",
+    "[2026-12-23T16:39:32.189Z] Next experiment designed: 한국 입찰·제안서 AI 작성 도구 48시간 한국 시장 검증."
   ]
 }
