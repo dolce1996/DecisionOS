@@ -1,6 +1,6 @@
 {
   "systemStatus": "AI CEO running Korea public-data market engine",
-  "lastRun": "2026-12-29T03:16:40.315Z",
+  "lastRun": "2026-12-29T11:18:30.534Z",
   "topCandidate": "한국 입찰·제안서 AI 작성 도구",
   "company": {
     "mission": "한국 공공·정부·조달·창업지원 공개 신호를 최대한 수집하고, 수익성 높은 사업을 고르고, 다음 실험을 설계하는 AI CEO 대시보드입니다.",
@@ -11,7 +11,7 @@
   },
   "kpis": {
     "liveSignals": 307,
-    "publicSignals": 126,
+    "publicSignals": 125,
     "sources": 10,
     "opportunitiesScored": 6,
     "topScore": 100,
@@ -21,11 +21,11 @@
   "decision": {
     "score": 100,
     "action": "BUILD_EXPERIMENT",
-    "summary": "한국 입찰·제안서 AI 작성 도구가 현재 한국 시장 1순위입니다. 전체 공개 신호 307개, 공공/정부/조달 신호 126개, 수익성/제작용이성/공공데이터 적합도/위험도를 반영했습니다.",
-    "reason": "무료 공개/공공 신호 기준으로 한국 입찰·제안서 AI 작성 도구가 가장 강합니다. 공공 신호 126개가 수집되었고, 공공데이터 적합도와 수익성이 모두 높아 첫 MVP 실험 대상으로 선정합니다."
+    "summary": "한국 입찰·제안서 AI 작성 도구가 현재 한국 시장 1순위입니다. 전체 공개 신호 307개, 공공/정부/조달 신호 125개, 수익성/제작용이성/공공데이터 적합도/위험도를 반영했습니다.",
+    "reason": "무료 공개/공공 신호 기준으로 한국 입찰·제안서 AI 작성 도구가 가장 강합니다. 공공 신호 125개가 수집되었고, 공공데이터 적합도와 수익성이 모두 높아 첫 MVP 실험 대상으로 선정합니다."
   },
   "experiment": {
-    "id": "EXP-20261229031640",
+    "id": "EXP-20261229111830",
     "title": "한국 입찰·제안서 AI 작성 도구 48시간 한국 시장 검증",
     "market": "한국",
     "hypothesis": "입찰 참여 중소기업, SI 업체, 용역 회사는 입찰 공고 요약 + 제안서 초안 + 제출 체크리스트에 비용을 지불할 가능성이 있다.",
@@ -39,7 +39,7 @@
     {
       "name": "한국 입찰·제안서 AI 작성 도구",
       "score": 100,
-      "summary": "한국 중소기업의 입찰·제안서 작성 부담을 줄이는 문서 자동화 서비스입니다. 신호 77개, 공공신호 46개, 수익성 92, 제작용이성 70, 공공데이터적합도 90, 위험도 58.",
+      "summary": "한국 중소기업의 입찰·제안서 작성 부담을 줄이는 문서 자동화 서비스입니다. 신호 76개, 공공신호 45개, 수익성 92, 제작용이성 70, 공공데이터적합도 90, 위험도 58.",
       "target": "입찰 참여 중소기업, SI 업체, 용역 회사",
       "product": "입찰 공고 요약 + 제안서 초안 + 제출 체크리스트",
       "evidence": [
@@ -49,13 +49,6 @@
           "query": "site:g2b.go.kr AI 용역 입찰 제안서",
           "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTFBfQnpuOVc2TVYwTG9mZzg2c2JFTTY1WmlOblgwSFhGMk1qcnctMVNhYk4yOVNaT1FmTVE?oc=5",
           "createdAt": "Sat, 05 Nov 2016 23:59:17 GMT"
-        },
-        {
-          "source": "나라장터/조달",
-          "title": "AI & AX 기술 역량 강화 재직자 교육 용역 제안요청서 - 나라장터",
-          "query": "site:g2b.go.kr AI 용역 입찰 제안서",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQemtZc0ltc1doU3VNZHZjdmYxUjJfSS1Bd3Fqd19LdjZ1MHRtNFJhcW5uSm9maGNHUEpFUWRVT2E1WXdIcXpVNlRTd2JyVTF2ckUxWEZidHV0bEZ6cHB0eHdtVUNDV1JOOFpybW9fWU93LTdkUnRuTHVwZTlUNXNGSy1YbTM4TlFzdFJRa1MxZldkWGlPYlMwVUw0WjBOUEJyT3VaZGtjY1hEeXByM0ZiZlR4Yw?oc=5",
-          "createdAt": "Tue, 24 Nov 2026 08:29:05 GMT"
         },
         {
           "source": "나라장터/조달",
@@ -73,17 +66,24 @@
         },
         {
           "source": "나라장터/조달",
-          "title": "2026학년도글로벌 AI 리서치 프로그램 위탁 운영 용역 입찰 - 나라장터",
+          "title": "AI & AX 기술 역량 강화 재직자 교육 용역 제안요청서 - 나라장터",
           "query": "site:g2b.go.kr AI 용역 입찰 제안서",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQREFvZGhZX0dVTVVkNG0tTWkwY0hYemlsdWk3TlYyVVMya2ZiX055UlVzbjdGQURjLVBYRVcwRWhLQ1JDclU3clFHN1RjcnFVQjA4eXhxRU1jcjNVZ0NGdVNBVDFDcDBlWjZxYXlSMHZYcXFYdmhvdGNvZjlXd0hwcmRqcUJNR2Z0M1RhcjZ2QmFxUzhEZjN3RnhmdHBHa3I4bmlkMGFLYUMzUnRST245Vzk4MWZJNUNvWXRBcEVVakZVZEJ6MXlzcEdiczVRNlg4S3pNdzNB?oc=5",
-          "createdAt": "Mon, 07 Dec 2026 17:59:48 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQemtZc0ltc1doU3VNZHZjdmYxUjJfSS1Bd3Fqd19LdjZ1MHRtNFJhcW5uSm9maGNHUEpFUWRVT2E1WXdIcXpVNlRTd2JyVTF2ckUxWEZidHV0bEZ6cHB0eHdtVUNDV1JOOFpybW9fWU93LTdkUnRuTHVwZTlUNXNGSy1YbTM4TlFzdFJRa1MxZldkWGlPYlMwVUw0WjBOUEJyT3VaZGtjY1hEeXByM0ZiZlR4Yw?oc=5",
+          "createdAt": "Tue, 24 Nov 2026 08:29:05 GMT"
         },
         {
           "source": "나라장터/조달",
-          "title": "공고문 - 나라장터",
+          "title": "AI 서비스 음악저작권 사용료 징수규정 연구용역 제안요청서 - 나라장터",
           "query": "site:g2b.go.kr AI 용역 입찰 제안서",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcE83ZGgwS2dMNU14eWJyLWFWb2ZHSXlCR24wV241Ull6RloxSW5HcnRvb21aT0Fxdkc1N2FJQ3FndERFNVpyWS1rQkdUcjhWZ09sWHlkZjhDSGVObWk0Q243NnVoRjVPWEF3ZlJJbHNQTm9HTDg4b3JCMHBNLTVOVElPY2t2X0ZNbWJHa28xYXhEY09wT0lvV0hqdkNETS1VdVdQQTRkclhPY1hyWkxyb3VqM1BUS2NOUHhrcklQSmNGS1MyXzVDZkVEak5HSDVXZl9ReG53?oc=5",
-          "createdAt": "Fri, 08 May 2026 02:45:03 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRGMzM3JKaDJfQkdSeUstTzllTFBKMkpmczhMLUt6eXptNWc5aWdQcldWRlJ0WTZuMzdJLWxkSUpFaXVtN01WblZTeHFHakRaZlJaR0hhamNqeE5GZjkzZTBCYk1jcy1XYUlpVnFtZi1jZGN4UjRUdlkzZ1AtMWZGU2ZGYktHdkZRNE1jbnNNWmY3YmVYTmJucDZEVE05WEZRSnhwT1pSVUFYTmtjd1dhbXY0Q0tjaE5lY2c2RVRFUWFPa0tnTkRnVEh6MHVhdVQxVTRJVUdn?oc=5",
+          "createdAt": "Thu, 18 Jun 2026 07:00:00 GMT"
+        },
+        {
+          "source": "나라장터/조달",
+          "title": "AI 기반 학습·학사 지원 통합 플랫폼 개발 제안요청서 - 나라장터",
+          "query": "site:g2b.go.kr AI 용역 입찰 제안서",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYjdxM3hoSEoxczltSGxtNjhEX3lqVEVNeHZ2dXRTRzFtcWFYdnJHX2RuZmh3c1d2dXpGLWtPQWhTNWZ6U0xTS2FiNnFnVlhZdjNfVVRlbkQtTGVpcEp3TGp3WUtfQUtQVmVnSjJ3RFota2dJdVZHN1YxTTI5MjN5Q3IxMlFGQXdhNW1jNnpUVktiWEJneHNWWTlyNXNkb0d3cU1xU0lmNWNQX2JLcjVVaHpybWxzbUV5Z3dMMFhaeFZiU2EzemVkVjBmelV5UmRiYU1WdGt3?oc=5",
+          "createdAt": "Mon, 05 Jan 2026 20:48:46 GMT"
         }
       ]
     },
@@ -141,7 +141,7 @@
     {
       "name": "한국 소상공인 업무 자동화 Finder",
       "score": 100,
-      "summary": "반복 수작업이 많은 한국 소상공인의 업무를 자동화 상품으로 전환합니다. 신호 145개, 공공신호 60개, 수익성 84, 제작용이성 78, 공공데이터적합도 76, 위험도 45.",
+      "summary": "반복 수작업이 많은 한국 소상공인의 업무를 자동화 상품으로 전환합니다. 신호 146개, 공공신호 60개, 수익성 84, 제작용이성 78, 공공데이터적합도 76, 위험도 45.",
       "target": "한국 소상공인, 학원, 병원, 매장, 1인 사업자",
       "product": "업종별 반복 업무 자동화 템플릿 + 소형 SaaS",
       "evidence": [
@@ -344,15 +344,15 @@
     }
   ],
   "logs": [
-    "[2026-12-29T03:16:40.315Z] Korea public-data CEO engine started.",
-    "[2026-12-29T03:16:40.466Z] Reddit failed: r/korea — HTTP 403",
-    "[2026-12-29T03:16:40.518Z] Reddit failed: r/Entrepreneur — HTTP 403",
-    "[2026-12-29T03:16:40.565Z] Reddit failed: r/smallbusiness — HTTP 403",
-    "[2026-12-29T03:16:40.627Z] Reddit failed: r/SaaS — HTTP 403",
-    "[2026-12-29T03:16:40.315Z] 307 total Korean-market signals collected.",
-    "[2026-12-29T03:16:40.315Z] 126 public-sector/government/procurement signals collected.",
-    "[2026-12-29T03:16:40.315Z] 10 public sources used.",
-    "[2026-12-29T03:16:40.315Z] CEO selected: 한국 입찰·제안서 AI 작성 도구 (100/100).",
-    "[2026-12-29T03:16:40.315Z] Next experiment designed: 한국 입찰·제안서 AI 작성 도구 48시간 한국 시장 검증."
+    "[2026-12-29T11:18:30.534Z] Korea public-data CEO engine started.",
+    "[2026-12-29T11:18:30.658Z] Reddit failed: r/korea — HTTP 403",
+    "[2026-12-29T11:18:30.690Z] Reddit failed: r/Entrepreneur — HTTP 403",
+    "[2026-12-29T11:18:30.717Z] Reddit failed: r/smallbusiness — HTTP 403",
+    "[2026-12-29T11:18:30.746Z] Reddit failed: r/SaaS — HTTP 403",
+    "[2026-12-29T11:18:30.534Z] 307 total Korean-market signals collected.",
+    "[2026-12-29T11:18:30.534Z] 125 public-sector/government/procurement signals collected.",
+    "[2026-12-29T11:18:30.534Z] 10 public sources used.",
+    "[2026-12-29T11:18:30.534Z] CEO selected: 한국 입찰·제안서 AI 작성 도구 (100/100).",
+    "[2026-12-29T11:18:30.534Z] Next experiment designed: 한국 입찰·제안서 AI 작성 도구 48시간 한국 시장 검증."
   ]
 }
