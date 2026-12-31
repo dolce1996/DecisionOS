@@ -1,6 +1,6 @@
 {
   "systemStatus": "AI CEO running Korea public-data market engine",
-  "lastRun": "2026-12-31T01:24:09.906Z",
+  "lastRun": "2026-12-31T08:14:09.128Z",
   "topCandidate": "한국 입찰·제안서 AI 작성 도구",
   "company": {
     "mission": "한국 공공·정부·조달·창업지원 공개 신호를 최대한 수집하고, 수익성 높은 사업을 고르고, 다음 실험을 설계하는 AI CEO 대시보드입니다.",
@@ -10,22 +10,22 @@
     "currentGoal": "무료 공개/공공 데이터만으로 한국 시장 1순위 사업 결정"
   },
   "kpis": {
-    "liveSignals": 82,
-    "publicSignals": 0,
-    "sources": 2,
+    "liveSignals": 306,
+    "publicSignals": 126,
+    "sources": 10,
     "opportunitiesScored": 6,
-    "topScore": 88,
+    "topScore": 100,
     "experimentsDesigned": 1,
     "decisionsStored": 1
   },
   "decision": {
-    "score": 88,
+    "score": 100,
     "action": "BUILD_EXPERIMENT",
-    "summary": "한국 입찰·제안서 AI 작성 도구가 현재 한국 시장 1순위입니다. 전체 공개 신호 82개, 공공/정부/조달 신호 0개, 수익성/제작용이성/공공데이터 적합도/위험도를 반영했습니다.",
-    "reason": "무료 공개/공공 신호 기준으로 한국 입찰·제안서 AI 작성 도구가 가장 강합니다. 공공 신호 0개가 수집되었고, 공공데이터 적합도와 수익성이 모두 높아 첫 MVP 실험 대상으로 선정합니다."
+    "summary": "한국 입찰·제안서 AI 작성 도구가 현재 한국 시장 1순위입니다. 전체 공개 신호 306개, 공공/정부/조달 신호 126개, 수익성/제작용이성/공공데이터 적합도/위험도를 반영했습니다.",
+    "reason": "무료 공개/공공 신호 기준으로 한국 입찰·제안서 AI 작성 도구가 가장 강합니다. 공공 신호 126개가 수집되었고, 공공데이터 적합도와 수익성이 모두 높아 첫 MVP 실험 대상으로 선정합니다."
   },
   "experiment": {
-    "id": "EXP-20261231012409",
+    "id": "EXP-20261231081409",
     "title": "한국 입찰·제안서 AI 작성 도구 48시간 한국 시장 검증",
     "market": "한국",
     "hypothesis": "입찰 참여 중소기업, SI 업체, 용역 회사는 입찰 공고 요약 + 제안서 초안 + 제출 체크리스트에 비용을 지불할 가능성이 있다.",
@@ -38,260 +38,321 @@
   "ideas": [
     {
       "name": "한국 입찰·제안서 AI 작성 도구",
-      "score": 88,
-      "summary": "한국 중소기업의 입찰·제안서 작성 부담을 줄이는 문서 자동화 서비스입니다. 신호 21개, 공공신호 0개, 수익성 92, 제작용이성 70, 공공데이터적합도 90, 위험도 58.",
+      "score": 100,
+      "summary": "한국 중소기업의 입찰·제안서 작성 부담을 줄이는 문서 자동화 서비스입니다. 신호 77개, 공공신호 45개, 수익성 92, 제작용이성 70, 공공데이터적합도 90, 위험도 58.",
       "target": "입찰 참여 중소기업, SI 업체, 용역 회사",
       "product": "입찰 공고 요약 + 제안서 초안 + 제출 체크리스트",
       "evidence": [
         {
-          "source": "Hacker News",
-          "title": "Show HN: Alba – Earn and bid on unique software using idle AI credits",
-          "query": "vertical AI SaaS",
-          "url": "https://alba-run.vercel.app/",
-          "createdAt": "2026-02-27T15:25:40Z"
+          "source": "나라장터/조달",
+          "title": "나라장터 - 나라장터",
+          "query": "site:g2b.go.kr AI 용역 입찰 제안서",
+          "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTFBfQnpuOVc2TVYwTG9mZzg2c2JFTTY1WmlOblgwSFhGMk1qcnctMVNhYk4yOVNaT1FmTVE?oc=5",
+          "createdAt": "Sat, 05 Nov 2016 23:59:17 GMT"
         },
         {
-          "source": "GitHub Search",
-          "title": "karwasanjay007/proposal-generator-docs: OfferProof: a proposal generator. Requirements, design, diagrams and evidence.",
-          "query": "proposal generator created:>2026-06-01",
-          "url": "https://github.com/karwasanjay007/proposal-generator-docs",
-          "createdAt": "2026-12-26T00:16:57Z"
+          "source": "나라장터/조달",
+          "title": "『올인원 AI 투자 레벨업 프로그램 운영 용역』 제안서 제출안내 공고(협상에 의한 계약) - 나라장터",
+          "query": "site:g2b.go.kr AI 용역 입찰 제안서",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNS1U1d29vWGI0YVhyYUNta193MGpBU09PaFhQUXgzNUl4RkJCeXhsbElIUUlkUjd5dTBFVG5ZSXVMVGJTbWF2VWJjTTk4b2hYR0Q0MWpybzJZbVR5bWRiSjVKMzJNVU9DVDdPNkVMQmgwNXJQQjZydTVaNDBzN3Rad3dhRFdyU25CM0E5T2JpU3QzR3RFVXFsZV9VS1AzNWxCUWgtLUUxTU5vUW55RUpTRlVRaWxVVEVZZ1VmaWNQalFBTFJ2RzdNMTJvcjVQTnI5SWx3Vjhn?oc=5",
+          "createdAt": "Wed, 16 Dec 2026 01:00:00 GMT"
         },
         {
-          "source": "GitHub Search",
-          "title": "tlabedzki/Pricing-Engine: Price proposal engine for a fictional online shop on Data Generator data. It estimates price elasticity per category from price history and sales. Within margin, competitor and step rules it picks the price with the highest expected profit and explains it in one sentence. The result is checked against the true elasticity and shown in a Dash app.",
-          "query": "proposal generator created:>2026-06-01",
-          "url": "https://github.com/tlabedzki/Pricing-Engine",
-          "createdAt": "2026-11-24T12:16:02Z"
+          "source": "나라장터/조달",
+          "title": "AI학습분석시스템 고도화 구축 용역 입찰공고 - 나라장터",
+          "query": "site:g2b.go.kr AI 용역 입찰 제안서",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOVZEamxpYmI3aUhIaXpuZkE2bDJ4MlEzX3owbFJBSnpxdU5VWUJ0QlhCalFRUFBrcnJoQ1E0MExGaGJSWmJ6VHNBNWRpVjRfNmZIUTNLWHNqZE8yLWMtajJOR2dMYkhNMlZGdGZMV1dvc0lLSFBtaDR0cXAxbE1pVml5M2VPeTFsTjI1bmJRY3lORHA1QXFBN2w3OE1xMVU3RnZodlg5UzVzcXhydlJPYWVQTlh4Q29iRXdRUmJJd0Q?oc=5",
+          "createdAt": "Tue, 04 Nov 2025 23:56:38 GMT"
         },
         {
-          "source": "GitHub Search",
-          "title": "arun23133/shamlatech-proposal-generator: Client proposal generator with costing, timelines and terms library",
-          "query": "proposal generator created:>2026-06-01",
-          "url": "https://github.com/arun23133/shamlatech-proposal-generator",
-          "createdAt": "2026-12-30T23:08:44Z"
+          "source": "나라장터/조달",
+          "title": "PMO 연구용역 입찰 제안요청서 - 나라장터",
+          "query": "site:g2b.go.kr AI 용역 입찰 제안서",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWGp0NU14b1R3X2RZaXRXbERXOEtPazhGWDV3dU1GZkJqMzJOaTh4anVSNmpTeUNLZE42a1JJSVZPSzRCSTN2YnliR2lBX1BvcVd5eUNmVFZHcEt1TS1VNDlPNEM4cDltUnlvWU5ZTlBtam1EbkRWZDJHUU1LbURaOTBfOHNRNlRVUVpXZFFlaFBmNEMyNWl1NVZYTXM3Z01idUJnQzlldjVJU3ZCZUY0MGNmOA?oc=5",
+          "createdAt": "Sun, 08 Nov 2026 01:06:37 GMT"
         },
         {
-          "source": "GitHub Search",
-          "title": "nvdigitalsolutions/nvoos-astro-forge: Astro Forge — WP→Astro static frontend generator (Proposal 096). The consumer-facing mirror of examples/nvoos-astro-forge in mcp-ai-wpoos; published to npm as @nvdigitalsolutions/nvoos-astro-forge.",
-          "query": "proposal generator created:>2026-06-01",
-          "url": "https://github.com/nvdigitalsolutions/nvoos-astro-forge",
-          "createdAt": "2026-11-02T14:44:46Z"
+          "source": "나라장터/조달",
+          "title": "가톨릭대학교 서울성모병원 AI 전담 조직 운영계획 수립을 위한 컨설팅 용역 업체 선정 입찰공고 - 나라장터",
+          "query": "site:g2b.go.kr AI 용역 입찰 제안서",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdDVPTFpmR2hKdGtlYnhQaFd1TEhVWUJqZFZvMmdyaUQtU2hBdjNhUmUzNEt3OTBlS2VzaXVtTUhKcWp4RkNTY0F3TFpFRno0TGY1dVpQSmFreWhWUVFyVGZXQzRlX0ZRYlpUeU53bFkxSWRlbGg4cTc5MXdLM2V6M1l6QkdnRVNhd2ptb2lGMUw4RjRSQmVNa1hKMGFQY2xtd0lxUzB1ZUFyMElRZmtFUVcyLWdlX2JQNWNKYl9fZVVmX2JmNGNERTFXWWNEOGgtOW5ETV93?oc=5",
+          "createdAt": "Mon, 18 May 2026 07:00:00 GMT"
         },
         {
-          "source": "GitHub Search",
-          "title": "joediller-vogts/Wedding-Proposal-Generator: Proposal generator for internal purposes",
-          "query": "proposal generator created:>2026-06-01",
-          "url": "https://github.com/joediller-vogts/Wedding-Proposal-Generator",
-          "createdAt": "2026-07-24T14:26:48Z"
-        }
-      ]
-    },
-    {
-      "name": "한국 소상공인 업무 자동화 Finder",
-      "score": 87,
-      "summary": "반복 수작업이 많은 한국 소상공인의 업무를 자동화 상품으로 전환합니다. 신호 24개, 공공신호 0개, 수익성 84, 제작용이성 78, 공공데이터적합도 76, 위험도 45.",
-      "target": "한국 소상공인, 학원, 병원, 매장, 1인 사업자",
-      "product": "업종별 반복 업무 자동화 템플릿 + 소형 SaaS",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "title": "Brutal feedback on my failed idea (anyone up for part-time interview?)",
-          "query": "Korean startup automation",
-          "url": "https://news.ycombinator.com/item?id=43840606",
-          "createdAt": "2025-04-30T02:31:30Z"
-        },
-        {
-          "source": "Hacker News",
-          "title": "Ask HN: Building AI notetaker for immigrant founders. What am I missing?",
-          "query": "Korean startup automation",
-          "url": "https://news.ycombinator.com/item?id=43638474",
-          "createdAt": "2025-04-09T21:57:39Z"
-        },
-        {
-          "source": "Hacker News",
-          "title": "Ask HN: If you have a great product that people love, so what next?",
-          "query": "Korean startup automation",
-          "url": "https://news.ycombinator.com/item?id=33607075",
-          "createdAt": "2022-11-15T09:28:11Z"
-        },
-        {
-          "source": "Hacker News",
-          "title": "Launch HN: Axiom (YC W21) – No-code browser automation a.k.a. RPA for everyone",
-          "query": "Korean startup automation",
-          "url": "https://news.ycombinator.com/item?id=26327717",
-          "createdAt": "2021-03-03T12:58:02Z"
-        },
-        {
-          "source": "GitHub Search",
-          "title": "ToothMonetary/viruagent-naver-blog-automation: ViruAgent Naver Blog Automation is an AI-powered automation tool that streamlines topic research, content drafting, SEO formatting, and scheduled publishing for Naver Blog accounts. Marketers and bloggers use it to scale consistent Korean-language posts, manage multiple blogs, and reduce manual editing workflows.",
-          "query": "korea ai automation created:>2026-06-01",
-          "url": "https://github.com/ToothMonetary/viruagent-naver-blog-automation",
-          "createdAt": "2026-12-27T17:39:52Z"
-        },
-        {
-          "source": "GitHub Search",
-          "title": "gethanda/handa-daily: By Handa. An AI software factory, constantly evolving, run by people. Practical guides on orders, drawings, stock and quotes (한국어, 日本語, English): gethanda.com",
-          "query": "korea ai automation created:>2026-06-01",
-          "url": "https://github.com/gethanda/handa-daily",
-          "createdAt": "2026-12-17T10:26:05Z"
-        }
-      ]
-    },
-    {
-      "name": "한국 규제·세금 변경 알림 서비스",
-      "score": 68,
-      "summary": "자영업자가 놓치기 쉬운 세금·노무·규정 변화를 알림 서비스로 만듭니다. 신호 11개, 공공신호 0개, 수익성 87, 제작용이성 62, 공공데이터적합도 88, 위험도 62.",
-      "target": "자영업자, 프리랜서, 작은 법인",
-      "product": "세금/노무/규정 변경 알림 + 체크리스트",
-      "evidence": [
-        {
-          "source": "GitHub Search",
-          "title": "jungyo8156-alt/daily-calc-hub: 30 free browser calculators — Korean tax, VAT/margin, freelance rate, SaaS LTV. Static HTML, client-side only.",
-          "query": "korean saas created:>2026-06-01",
-          "url": "https://github.com/jungyo8156-alt/daily-calc-hub",
-          "createdAt": "2026-12-17T22:46:01Z"
-        },
-        {
-          "source": "GitHub Search",
-          "title": "empv26/EMPV: EMPV official site (Bergamo, Italy): custom software, ERP automation, local AI, EU AI Act compliance, Research Notes, and read-only MCP server.",
-          "query": "compliance automation created:>2026-06-01",
-          "url": "https://github.com/empv26/EMPV",
-          "createdAt": "2026-09-25T11:38:22Z"
-        },
-        {
-          "source": "GitHub Search",
-          "title": "Kelronmos/structured-workflow-intelligence--swi--v1.02: Structured Workflow Intelligence (SWI) is a policy-aware, evidence-driven workflow intelligence platform designed for governance, compliance, safety-critical automation, and explainable AI execution.",
-          "query": "compliance automation created:>2026-06-01",
-          "url": "https://github.com/Kelronmos/structured-workflow-intelligence--swi--v1.02",
-          "createdAt": "2026-07-07T14:41:30Z"
-        },
-        {
-          "source": "GitHub Search",
-          "title": "bigde-live/n8n-compliance-automation-templates: Production n8n workflow templates for EU Customs (ICS2/NCTS/ASYCUDA), Peppol/PINT-AE/KSeF e-Invoicing, EU EPR, Maritime Sanctions KYC, Spain BOE Auctions & CNMV alerts.",
-          "query": "compliance automation created:>2026-06-01",
-          "url": "https://github.com/bigde-live/n8n-compliance-automation-templates",
-          "createdAt": "2026-12-07T10:55:44Z"
-        },
-        {
-          "source": "GitHub Search",
-          "title": "kkyler24/husky-itgc-compliance: Portfolio project for fictional Husky Engines: security exceptions, IT general controls, and risk register automation.",
-          "query": "compliance automation created:>2026-06-01",
-          "url": "https://github.com/kkyler24/husky-itgc-compliance",
-          "createdAt": "2026-12-18T23:56:26Z"
-        },
-        {
-          "source": "GitHub Search",
-          "title": "atool3800-stack/project_20260813_004054_cff38d45: Oceania (AU/NZ) government open-data license compliance audit - hourly HF dataset scan, policy comparison and GitHub issue automation",
-          "query": "compliance automation created:>2026-06-01",
-          "url": "https://github.com/atool3800-stack/project_20260813_004054_cff38d45",
-          "createdAt": "2026-08-13T07:06:16Z"
+          "source": "나라장터/조달",
+          "title": "생성형 AI 실감콘텐츠 전시 공간 조성 용역 입찰공고 - 나라장터",
+          "query": "site:g2b.go.kr AI 용역 입찰 제안서",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRXZhNTVUa0dDUWVxMlY2QlFMdktBdm1xQ0U3UW1DcEtBdVZoQTdOcm1lblBpMnpwbzBSN3VJQjVmdmpxTE9iT1RIaU5tYjhPdG5YNGFtdHVTX1ZYTVh5bDVObEhxajNaR1lDU2lJQk0xSERNS2N3MjBlZ2VCRjY0dkpMYktsc0ZUWG0tWHNFOTY4WWNTamhKY3N6NDdhU1ppNDhfRzFjMmd3SWZkUkt2ZEFkZU42S25wU0lNLURmWnNvY2lpOFN4ekpxMmZKd1pPVlRJ?oc=5",
+          "createdAt": "Fri, 18 Sep 2026 07:00:00 GMT"
         }
       ]
     },
     {
       "name": "한국 정부지원금·보조금 Finder",
-      "score": 60,
-      "summary": "복잡한 한국 정부지원금 정보를 업종별로 자동 매칭합니다. 신호 2개, 공공신호 0개, 수익성 86, 제작용이성 76, 공공데이터적합도 94, 위험도 54.",
+      "score": 100,
+      "summary": "복잡한 한국 정부지원금 정보를 업종별로 자동 매칭합니다. 신호 46개, 공공신호 35개, 수익성 86, 제작용이성 76, 공공데이터적합도 94, 위험도 54.",
       "target": "소상공인, 스타트업, 중소기업",
       "product": "지원사업 자동 매칭 + 신청 체크리스트 + 알림",
       "evidence": [
         {
-          "source": "Hacker News",
-          "title": "Ask HN: Building AI notetaker for immigrant founders. What am I missing?",
-          "query": "Korean startup automation",
-          "url": "https://news.ycombinator.com/item?id=43638474",
-          "createdAt": "2025-04-09T21:57:39Z"
+          "source": "K-Startup",
+          "title": "문서뷰어 - k-startup.go.kr",
+          "query": "site:k-startup.go.kr 창업지원사업 AI 자동화",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hRWpjQWtmMUp6YWJUNFJzaG5MaXNHYTNkT0JZd1lFUF9pdERuRHl4ZnNCLUdDcWxZaWNBbnI1dF9iTW4zdUQ0XzlhLWRQeDBuZ2huS3JqcS1PZjYxSU9acHpvenhBR1hUUmtTcGpPa3Rob2hE?oc=5",
+          "createdAt": "Wed, 30 Dec 2026 14:06:37 GMT"
         },
         {
-          "source": "GitHub Search",
-          "title": "kaelbuild/kaelbuild: Kael: GitHub profile README and the tools I ship. Korean government support programs as JSON, GrantScout, and a free SaaS stack cost calculator.",
-          "query": "korean saas created:>2026-06-01",
-          "url": "https://github.com/kaelbuild/kaelbuild",
-          "createdAt": "2026-12-23T15:29:59Z"
+          "source": "K-Startup",
+          "title": "창업진흥원, K-Startup 바로가기 - k-startup.go.kr",
+          "query": "site:k-startup.go.kr 창업지원사업 AI 자동화",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1TeXJQR1RCMS1rR0U0VHdMY3pFV3NlVWhKN2hobk55NGtWMnl5RFQ2VGpPQ2hWQTVxanhrOHI2dXN4UQ?oc=5",
+          "createdAt": "Wed, 23 Dec 2015 16:28:36 GMT"
+        },
+        {
+          "source": "K-Startup",
+          "title": "- k-startup.go.kr",
+          "query": "site:k-startup.go.kr 창업지원사업 AI 자동화",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FSS1tR3BYdlk0OXp1WFRwX3o5elVOTTExTXBSZ0hNM2poNlJXdlVfS0hCVmthWG5rSTFMcGc4N3Z5alBBcGlXRW5Md3dobTU5OUNBdGZDTXQxeVJHWkxfeVBsVDlUVXUxMkkxSFR3?oc=5",
+          "createdAt": "Sun, 07 Aug 2022 23:04:03 GMT"
+        },
+        {
+          "source": "K-Startup",
+          "title": "K-Startup 창업지원포털 - k-startup.go.kr",
+          "query": "site:k-startup.go.kr 소상공인 창업 지원사업",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1QV1BOTENXNU9EUldfdm9BelNMSXR6eTM1RTRhemgxWVk3LWxpcnNYa0FQUnAzUTFqNDBub1ljUndCNGpEZ1E?oc=5",
+          "createdAt": "Thu, 17 Oct 2024 07:52:12 GMT"
+        },
+        {
+          "source": "중소벤처기업부",
+          "title": "중소벤처기업부 장관 - 중소벤처기업부",
+          "query": "site:mss.go.kr 소상공인 지원사업 디지털",
+          "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTFBZbFNjbEF1OW1oWVVGNktiYk16X1RsUU16eGJLbHhPNm9zTElwZkpfQlNfZ2lWZFh1Nmc?oc=5",
+          "createdAt": "Thu, 06 Dec 2018 11:42:47 GMT"
+        },
+        {
+          "source": "중소벤처기업부",
+          "title": "보도자료 - 알림소식 - 경남지방중소벤처기업청 - 중소벤처기업부",
+          "query": "site:mss.go.kr 소상공인 지원사업 디지털",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VNGJTQjcxcFZjaWVZZGNTZ09kTjd2cFotcDJmNUJYVGFuREdWbHRKalRoVDcwMTF0S1E4aFFpN3QwMDJwRGwtX3hBb3NSVVo0OExDaHI0TW1tVGtyVFVoRUJTRm5vczNYMjNVMEJOazk5T1dXdWlod2VhMA?oc=5",
+          "createdAt": "Mon, 28 Dec 2026 14:40:05 GMT"
+        }
+      ]
+    },
+    {
+      "name": "한국 요양원·시니어 케어 비교 엔진",
+      "score": 100,
+      "summary": "고령화와 정보 비대칭이 큰 요양시설 선택 문제를 비교 서비스로 만듭니다. 신호 24개, 공공신호 12개, 수익성 88, 제작용이성 72, 공공데이터적합도 82, 위험도 50.",
+      "target": "부모님 요양시설을 찾는 가족",
+      "product": "시설 비교표, 체크리스트, 상담 리드, 프리미엄 리포트",
+      "evidence": [
+        {
+          "source": "공공데이터포털",
+          "title": "국민건강보험공단_장기요양기관 시설별 상세조회 서비스 - 공공데이터포털",
+          "query": "site:data.go.kr 요양기관 데이터 API",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fc2VIcVNOTE1OOUNwaWd1N3N1cktlNnZESEdwQzFQUEJtUEdUWEI2VHo3aGxLcWN5ZThyZTR6N1N2dlR6TG1CTkFueG5neE03ZzBxclB4Qkh1VVU?oc=5",
+          "createdAt": "Thu, 04 Jun 2020 19:26:15 GMT"
+        },
+        {
+          "source": "공공데이터포털",
+          "title": "건강보험심사평가원_요양기관개폐업정보조회서비스 - 공공데이터포털",
+          "query": "site:data.go.kr 요양기관 데이터 API",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93YTBPS1pRazBaWlBnUEw0M2xFdmhITTlWQW4tNlVYYThMOWhzVURoS01fR0ZNYmtxVUVrN09HWE1OSmZsWnhHcDFGb1pWZjlfeGlqNC1oWUlhd3M?oc=5",
+          "createdAt": "Thu, 01 Jul 2021 05:30:39 GMT"
+        },
+        {
+          "source": "공공데이터포털",
+          "title": "건강보험심사평가원_약국정보서비스 - 공공데이터포털",
+          "query": "site:data.go.kr 요양기관 데이터 API",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00TVVwYTlOcVd2VV9GWl9yd1Y4WTRRVjEtWVlRb3JwS2N5dDlfbnh4eUh4bkZ0cGtubWpuV1VuX21aVEloWFMxaXBvWnN3aHZFSldtblpMdUk2N1k?oc=5",
+          "createdAt": "Sun, 02 Aug 2020 13:15:29 GMT"
+        },
+        {
+          "source": "공공데이터포털",
+          "title": "건강보험심사평가원_요양기관 개설 현황_20251231 - 공공데이터포털",
+          "query": "site:data.go.kr 요양기관 데이터 API",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QRGRaQ0h5ZHh2Qk8yLVhkbUlGVGYzMXZtNGstZGx5dU5PUWhMVmpTbmpGVVVuWlVYM055cHJJNk5DQVdhaGRJajRYVFVHQWVrUE8tSTR6S2NPcHFr?oc=5",
+          "createdAt": "Thu, 16 Jul 2020 09:55:22 GMT"
+        },
+        {
+          "source": "공공데이터포털",
+          "title": "경기도 광명시_재가장기요양기관 - 공공데이터포털",
+          "query": "site:data.go.kr 요양기관 데이터 API",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53bEZIa0R2TnY2OUl4ZjJCMUJHYlVkM1ZVel9mZE5BaE5PdVo5UlJUSzZqTUtBU0NmR3NERlYtMVJDRFRjV0V6Q1pHemRIX1BQVVpjY3pLZlVRTXM?oc=5",
+          "createdAt": "Tue, 29 Jun 2021 00:47:44 GMT"
+        },
+        {
+          "source": "공공데이터포털",
+          "title": "건강보험심사평가원_전국 병의원 및 약국 현황_20260930 - 공공데이터포털",
+          "query": "site:data.go.kr 요양기관 데이터 API",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4NmxsT080S2FQVEowbXN4NDVmV3dnTzNzVm9UY1V1VWZNOGs4VXVnNEJJOWl0ejNrYjdIckxlWEJ2ZlVBOUJaLUNnc2VxVDBiblE0QTEzSXFkQ0JX?oc=5",
+          "createdAt": "Tue, 26 May 2020 08:05:11 GMT"
+        }
+      ]
+    },
+    {
+      "name": "한국 소상공인 업무 자동화 Finder",
+      "score": 100,
+      "summary": "반복 수작업이 많은 한국 소상공인의 업무를 자동화 상품으로 전환합니다. 신호 148개, 공공신호 62개, 수익성 84, 제작용이성 78, 공공데이터적합도 76, 위험도 45.",
+      "target": "한국 소상공인, 학원, 병원, 매장, 1인 사업자",
+      "product": "업종별 반복 업무 자동화 템플릿 + 소형 SaaS",
+      "evidence": [
+        {
+          "source": "K-Startup",
+          "title": "문서뷰어 - k-startup.go.kr",
+          "query": "site:k-startup.go.kr 창업지원사업 AI 자동화",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hRWpjQWtmMUp6YWJUNFJzaG5MaXNHYTNkT0JZd1lFUF9pdERuRHl4ZnNCLUdDcWxZaWNBbnI1dF9iTW4zdUQ0XzlhLWRQeDBuZ2huS3JqcS1PZjYxSU9acHpvenhBR1hUUmtTcGpPa3Rob2hE?oc=5",
+          "createdAt": "Wed, 30 Dec 2026 14:06:37 GMT"
+        },
+        {
+          "source": "K-Startup",
+          "title": "창업진흥원, K-Startup 바로가기 - k-startup.go.kr",
+          "query": "site:k-startup.go.kr 창업지원사업 AI 자동화",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1TeXJQR1RCMS1rR0U0VHdMY3pFV3NlVWhKN2hobk55NGtWMnl5RFQ2VGpPQ2hWQTVxanhrOHI2dXN4UQ?oc=5",
+          "createdAt": "Wed, 23 Dec 2015 16:28:36 GMT"
+        },
+        {
+          "source": "K-Startup",
+          "title": "- k-startup.go.kr",
+          "query": "site:k-startup.go.kr 창업지원사업 AI 자동화",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FSS1tR3BYdlk0OXp1WFRwX3o5elVOTTExTXBSZ0hNM2poNlJXdlVfS0hCVmthWG5rSTFMcGc4N3Z5alBBcGlXRW5Md3dobTU5OUNBdGZDTXQxeVJHWkxfeVBsVDlUVXUxMkkxSFR3?oc=5",
+          "createdAt": "Sun, 07 Aug 2022 23:04:03 GMT"
+        },
+        {
+          "source": "K-Startup",
+          "title": "K-Startup 창업지원포털 - k-startup.go.kr",
+          "query": "site:k-startup.go.kr 소상공인 창업 지원사업",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1QV1BOTENXNU9EUldfdm9BelNMSXR6eTM1RTRhemgxWVk3LWxpcnNYa0FQUnAzUTFqNDBub1ljUndCNGpEZ1E?oc=5",
+          "createdAt": "Thu, 17 Oct 2024 07:52:12 GMT"
+        },
+        {
+          "source": "중소벤처기업부",
+          "title": "중소벤처기업부 장관 - 중소벤처기업부",
+          "query": "site:mss.go.kr 소상공인 지원사업 디지털",
+          "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTFBZbFNjbEF1OW1oWVVGNktiYk16X1RsUU16eGJLbHhPNm9zTElwZkpfQlNfZ2lWZFh1Nmc?oc=5",
+          "createdAt": "Thu, 06 Dec 2018 11:42:47 GMT"
+        },
+        {
+          "source": "중소벤처기업부",
+          "title": "보도자료 - 알림소식 - 경남지방중소벤처기업청 - 중소벤처기업부",
+          "query": "site:mss.go.kr 소상공인 지원사업 디지털",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VNGJTQjcxcFZjaWVZZGNTZ09kTjd2cFotcDJmNUJYVGFuREdWbHRKalRoVDcwMTF0S1E4aFFpN3QwMDJwRGwtX3hBb3NSVVo0OExDaHI0TW1tVGtyVFVoRUJTRm5vczNYMjNVMEJOazk5T1dXdWlod2VhMA?oc=5",
+          "createdAt": "Mon, 28 Dec 2026 14:40:05 GMT"
+        }
+      ]
+    },
+    {
+      "name": "한국 규제·세금 변경 알림 서비스",
+      "score": 100,
+      "summary": "자영업자가 놓치기 쉬운 세금·노무·규정 변화를 알림 서비스로 만듭니다. 신호 52개, 공공신호 22개, 수익성 87, 제작용이성 62, 공공데이터적합도 88, 위험도 62.",
+      "target": "자영업자, 프리랜서, 작은 법인",
+      "product": "세금/노무/규정 변경 알림 + 체크리스트",
+      "evidence": [
+        {
+          "source": "고용노동부/노무",
+          "title": "고용노동부 - 고용노동부",
+          "query": "site:moel.go.kr 자영업 노무 규정 변경",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA2U1FZOFpVY25OVWcxVDJmd2lUaXVUQlBsYnVsS0tLV29FcTFSalNCdE1GdXFtX245ZGVR?oc=5",
+          "createdAt": "Thu, 11 Apr 2013 14:45:01 GMT"
+        },
+        {
+          "source": "고용노동부/노무",
+          "title": "체불임금 해결 방법 - 노동포털",
+          "query": "site:moel.go.kr 자영업 노무 규정 변경",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hX21XbHJXazlZd0FsY19OVWRhYy1hQXcyV0RXNjFlNGZCaG5jdFUwdTNnbmdBOS1xdkt2RTlNX3VpeFhadjJGbDl5SC1kWHZaZ2hOUXZ2N2owcTFySDBIRE9R?oc=5",
+          "createdAt": "Mon, 06 Mar 2023 04:30:19 GMT"
+        },
+        {
+          "source": "고용노동부/노무",
+          "title": "플랫폼 기반 종사자(노무제공자) 고용보험 적용 설명자료 - 고용노동부",
+          "query": "site:moel.go.kr 자영업 노무 규정 변경",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLXk4T1FFemI1V244OG1naURVd3pPWHRMU0VHTm9ybVZ1Ym9VZFVTaHFqcEFJZ256TzdpUWZ4SW1yOHhwcTA2enZ6dnNaRUtXRWg3WFA2NnV3RUNGNnFuamlERW5mSndITS1mU3ZkMmpydFh0MS1jRHNCRVc4cXZGQXJ3UFlGeDdKTUJFUE82ODczcnF4ZjY5dm5SRTQ?oc=5",
+          "createdAt": "Sat, 01 Jan 2022 08:00:00 GMT"
+        },
+        {
+          "source": "고용노동부/노무",
+          "title": "플랫폼 노무제공자 고용보험 관련 주요 질의문답 - 고용노동부",
+          "query": "site:moel.go.kr 자영업 노무 규정 변경",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUpzWHNxaUV2aW5fdklYN3lqZmlnQk9vRnNoclBYSlNLV0RJaUpuWnp4c2QyUFg0UVp6RVFBLUhpdFgtN05vY1lQV2lXRUlIRG9TX3JIS1J2blZ5bzhsTndPSjV3RVFySy1xQmpQRlc0N3psdTlrU0NTbHNRQU1HNmI0QW0ta2lSWE1vc2pTb3hFekpUOEkyWFpuNVc?oc=5",
+          "createdAt": "Sat, 01 Jan 2022 08:00:00 GMT"
+        },
+        {
+          "source": "고용노동부/노무",
+          "title": ":: 고용노동부 모바일페이지 고객센터 :: - 고객상담센터",
+          "query": "site:moel.go.kr 자영업 노무 규정 변경",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iOTdtX0J5OUFNYWpfSWlkbF81Q2RMemVkdlZNQWtJekN3b1J0bFQxRTVjVktLcWlYVEdabGhsYVd4NFEwYkVpVE1NOUhVSTBxZ21oSGJnbGpXTzdx?oc=5",
+          "createdAt": "Wed, 11 Nov 2026 09:52:44 GMT"
+        },
+        {
+          "source": "고용노동부/노무",
+          "title": "보 도 자 료 - 고용노동부",
+          "query": "site:moel.go.kr 자영업 노무 규정 변경",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWHNnVWlkdnlKNW9JY1RmdWZuVDlaX1hoajVMQzVtV3lJSEE3Zlc4SkM5b1ZCMkNnUTZJdEFQdERDNHd4c1JpbTdGX3hQaEdPVXYzT1VPXzZkdzZtYkZSMU50ZWhzTkloMzNnT2x3dzdLdXBwYlNjdklyMjVDZXlzMTFkU0JjVXI2cWgtbE1neUJHMXlYZU96TjlPUDd0THV1S3VGaEV3?oc=5",
+          "createdAt": "Thu, 15 Sep 2022 07:00:00 GMT"
         }
       ]
     },
     {
       "name": "한국 로컬 서비스 리드 생성 사이트",
-      "score": 57,
-      "summary": "한국 지역 서비스 시장에서 고객 문의를 모아 업체에 연결합니다. 신호 4개, 공공신호 0개, 수익성 82, 제작용이성 84, 공공데이터적합도 55, 위험도 52.",
+      "score": 88,
+      "summary": "한국 지역 서비스 시장에서 고객 문의를 모아 업체에 연결합니다. 신호 8개, 공공신호 5개, 수익성 82, 제작용이성 84, 공공데이터적합도 55, 위험도 52.",
       "target": "지역 서비스업체와 고객",
       "product": "업종별 견적 요청 사이트 + 유료 리드 판매",
       "evidence": [
+        {
+          "source": "나라장터/조달",
+          "title": "「2027년 빅데이터 분석서비스 이용」 소액용역 견적제출 안내공고 - 나라장터",
+          "query": "site:g2b.go.kr 데이터 분석 용역 입찰",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOU5yWnJGSk1HVEk0U0NxdFpnemUxZUxzYW5FYTNXd0w4MGZtNExtWkk3c0VicEM1YzZIMU5xVmRzQ0xOeGhFdjJDZnZOem52SEZldjJBV1JSblRKajI0cHBPX1FvQ2RRYUw5Wml4RlVLSTQzNlBtZEdiNDdZdENHNnNpd3ZESWJQeS1HRmhlYjVSdlVmYmQtaVE1dktGNm4xWXdxU0QxR2FiYnVEeHlsQXlkQzZoVlIzNkp6MThGQmNXelpGckNQdzJzYnhwUC1jTk9zRDNR?oc=5",
+          "createdAt": "Wed, 09 Dec 2026 02:00:00 GMT"
+        },
+        {
+          "source": "중소벤처기업부",
+          "title": "디지털 전환에 따른 지역 소상공인 대응 방안 - 중소벤처기업부",
+          "query": "site:mss.go.kr 소상공인 지원사업 디지털",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNTZCamZISUNsNW43RkVHRjhDR0cwajdZV3llVmxwWE82MkxEdE5HQmpuakRXWTlBaW96Q1lPLVRLN18wbVg3LU1VX2d6QjB3cEhMQ29RQjNfOGxfRUJ6MmluX1A1TEVqU05fdXpEZFkwSkE1LS1SenNXTHItemtWY3JLZjNQWjAxaTB6c3dRR0N6ZWY1UlhhWjB4MUd0MTdrcjlsdzBJV1Ata0tfbkkzQ2V6RVlvck9PUlhTUV9DVQ?oc=5",
+          "createdAt": "Mon, 22 Mar 2021 09:12:28 GMT"
+        },
+        {
+          "source": "중소벤처기업부",
+          "title": "2026년「지역 주도형 AI 대전환」 사업 공고 - 중소벤처기업부",
+          "query": "site:mss.go.kr 중소기업 AI 지원사업",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM2FsSHktWmE3X1oxNWRwNU42SkhGYTRrcGNKcTRKTWxmMzZjNVdidzRBRXFhdnVXdUhOSXFHd2xhNjZka0N2NDFCTk4xNWg2cmg2R19uNG9SSFNFYW1zRmIwOXdyMmFNZWd2VWpJVUloSnFZQkdBQ0YtSTJhby1CTTIyQmhUNG5jUTVZNlZiNnRqdw?oc=5",
+          "createdAt": "Wed, 04 Feb 2026 08:00:00 GMT"
+        },
+        {
+          "source": "소상공인시장진흥공단",
+          "title": "지역센터 - 소상공인시장진흥공단 - 소상공인시장진흥공단",
+          "query": "site:semas.or.kr 소상공인 지원사업",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxdnJNYlRPTklfN3BhUHppR3k5bUVQSThGUkx5N09mdjlmS2V0LVFZR0VlaElmUWg1clRvWkdEek1oWmpaWm9JU0o2aTRod0ZydEJCSzYwLTZIOXU2WGRxUVNtYkpBd1U?oc=5",
+          "createdAt": "Sat, 14 Apr 2018 04:59:09 GMT"
+        },
+        {
+          "source": "공공데이터포털",
+          "title": "소상공인시장진흥공단_공단본부 및 지역별 센터정보_20220425 - 공공데이터포털",
+          "query": "site:data.go.kr 소상공인 데이터 API",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zblg4S3VqOXEzUks2YzZQYTBDeW9PRTJkQzlLNHQwSlBXV2p5QXpURndqWGhnbEVOUVN1c3JCV0dqNmtrR1ZWYVdfcXd5eFhmd0IwRFpHMVRRZkNp?oc=5",
+          "createdAt": "Mon, 07 Nov 2022 16:04:43 GMT"
+        },
         {
           "source": "GitHub Search",
           "title": "willowform-studio/korea-launch-checklist: South Korea launch checklist for indie developers: Korean localization, Kakao/Naver login, Korean payments, PIPA consent, e-commerce rules.",
           "query": "korean saas created:>2026-06-01",
           "url": "https://github.com/willowform-studio/korea-launch-checklist",
           "createdAt": "2026-12-22T03:02:01Z"
-        },
-        {
-          "source": "GitHub Search",
-          "title": "aniketp-lgtm/leadstrategus-proposal-studio: LeadStrategus proposal generator",
-          "query": "proposal generator created:>2026-06-01",
-          "url": "https://github.com/aniketp-lgtm/leadstrategus-proposal-studio",
-          "createdAt": "2026-12-09T12:23:36Z"
-        },
-        {
-          "source": "GitHub Search",
-          "title": "empv26/EMPV: EMPV official site (Bergamo, Italy): custom software, ERP automation, local AI, EU AI Act compliance, Research Notes, and read-only MCP server.",
-          "query": "compliance automation created:>2026-06-01",
-          "url": "https://github.com/empv26/EMPV",
-          "createdAt": "2026-09-25T11:38:22Z"
-        },
-        {
-          "source": "GitHub Search",
-          "title": "VayuX-Systems/Sampati-CE: India-first, local-first open-source compliance automation platform — Rust core, Next.js dashboard and 8 pre-installed packs (DPDP, CERT-In, ISO 27001, NIST CSF, CIS, GDPR, Essential Eight, IT SPDI). AGPL-3.0.",
-          "query": "compliance automation created:>2026-06-01",
-          "url": "https://github.com/VayuX-Systems/Sampati-CE",
-          "createdAt": "2026-11-19T07:15:57Z"
         }
       ]
-    },
-    {
-      "name": "한국 요양원·시니어 케어 비교 엔진",
-      "score": 51,
-      "summary": "고령화와 정보 비대칭이 큰 요양시설 선택 문제를 비교 서비스로 만듭니다. 신호 0개, 공공신호 0개, 수익성 88, 제작용이성 72, 공공데이터적합도 82, 위험도 50.",
-      "target": "부모님 요양시설을 찾는 가족",
-      "product": "시설 비교표, 체크리스트, 상담 리드, 프리미엄 리포트",
-      "evidence": []
     }
   ],
   "logs": [
-    "[2026-12-31T01:24:09.906Z] Korea public-data CEO engine started.",
-    "[2026-12-31T01:24:10.002Z] Reddit failed: r/korea — HTTP 403",
-    "[2026-12-31T01:24:10.038Z] Reddit failed: r/Entrepreneur — HTTP 403",
-    "[2026-12-31T01:24:10.070Z] Reddit failed: r/smallbusiness — HTTP 403",
-    "[2026-12-31T01:24:10.103Z] Reddit failed: r/SaaS — HTTP 403",
-    "[2026-12-31T01:24:15.581Z] Market news failed: 한국 소상공인 자동화 — HTTP 503",
-    "[2026-12-31T01:24:16.130Z] Public sector search failed: K-Startup — HTTP 503",
-    "[2026-12-31T01:24:22.299Z] Market news failed: 한국 중소기업 AI 도입 — HTTP 503",
-    "[2026-12-31T01:24:25.778Z] Public sector search failed: K-Startup — HTTP 503",
-    "[2026-12-31T01:24:31.168Z] Public sector search failed: K-Startup — HTTP 503",
-    "[2026-12-31T01:24:31.345Z] Market news failed: 한국 요양원 비교 비용 — HTTP 503",
-    "[2026-12-31T01:24:36.650Z] Public sector search failed: 나라장터/조달 — HTTP 503",
-    "[2026-12-31T01:24:40.088Z] Market news failed: 한국 정부지원금 소상공인 — HTTP 503",
-    "[2026-12-31T01:24:43.289Z] Public sector search failed: 나라장터/조달 — HTTP 503",
-    "[2026-12-31T01:24:48.085Z] Market news failed: 한국 입찰 제안서 AI — HTTP 503",
-    "[2026-12-31T01:24:49.708Z] Public sector search failed: 나라장터/조달 — HTTP 503",
-    "[2026-12-31T01:24:56.197Z] Market news failed: 한국 세금 신고 자동화 — HTTP 503",
-    "[2026-12-31T01:24:59.411Z] Public sector search failed: 중소벤처기업부 — HTTP 503",
-    "[2026-12-31T01:25:01.621Z] Market news failed: 한국 규제 변화 자영업 — HTTP 503",
-    "[2026-12-31T01:25:05.011Z] Public sector search failed: 중소벤처기업부 — HTTP 503",
-    "[2026-12-31T01:25:08.451Z] Market news failed: 한국 가격 비교 서비스 — HTTP 503",
-    "[2026-12-31T01:25:13.371Z] Public sector search failed: 소상공인시장진흥공단 — HTTP 503",
-    "[2026-12-31T01:25:15.391Z] Market news failed: 한국 병원 예약 자동화 — HTTP 503",
-    "[2026-12-31T01:25:21.018Z] Public sector search failed: 공공데이터포털 — HTTP 503",
-    "[2026-12-31T01:25:24.796Z] Market news failed: 한국 부동산 문서 자동화 — HTTP 503",
-    "[2026-12-31T01:25:28.287Z] Public sector search failed: 공공데이터포털 — HTTP 503",
-    "[2026-12-31T01:25:34.644Z] Public sector search failed: 공공데이터포털 — HTTP 503",
-    "[2026-12-31T01:25:43.429Z] Public sector search failed: 고용노동부/노무 — HTTP 503",
-    "[2026-12-31T01:25:49.019Z] Public sector search failed: 국세청/세금 — HTTP 503",
-    "[2026-12-31T01:24:09.906Z] 82 total Korean-market signals collected.",
-    "[2026-12-31T01:24:09.906Z] 0 public-sector/government/procurement signals collected.",
-    "[2026-12-31T01:24:09.906Z] 2 public sources used.",
-    "[2026-12-31T01:24:09.906Z] CEO selected: 한국 입찰·제안서 AI 작성 도구 (88/100).",
-    "[2026-12-31T01:24:09.906Z] Next experiment designed: 한국 입찰·제안서 AI 작성 도구 48시간 한국 시장 검증."
+    "[2026-12-31T08:14:09.128Z] Korea public-data CEO engine started.",
+    "[2026-12-31T08:14:09.298Z] Reddit failed: r/korea — HTTP 403",
+    "[2026-12-31T08:14:09.353Z] Reddit failed: r/Entrepreneur — HTTP 403",
+    "[2026-12-31T08:14:09.394Z] Reddit failed: r/smallbusiness — HTTP 403",
+    "[2026-12-31T08:14:09.436Z] Reddit failed: r/SaaS — HTTP 403",
+    "[2026-12-31T08:14:09.128Z] 306 total Korean-market signals collected.",
+    "[2026-12-31T08:14:09.128Z] 126 public-sector/government/procurement signals collected.",
+    "[2026-12-31T08:14:09.128Z] 10 public sources used.",
+    "[2026-12-31T08:14:09.128Z] CEO selected: 한국 입찰·제안서 AI 작성 도구 (100/100).",
+    "[2026-12-31T08:14:09.128Z] Next experiment designed: 한국 입찰·제안서 AI 작성 도구 48시간 한국 시장 검증."
   ]
 }
